@@ -1,0 +1,44 @@
+# ============================================================
+# ComplyFlow AI - Dependencies
+# Python 3.10+
+# ============================================================
+
+# Core Framework
+streamlit==1.31.1
+python-dotenv==1.0.1
+
+# AI & LLM (using HuggingFace - FREE!)
+llama-index==0.14.13
+llama-index-core==0.12.52.post1
+llama-index-embeddings-huggingface==0.3.1
+sentence-transformers==3.3.1
+
+# Vector Database
+qdrant-client==1.16.2
+llama-index-vector-stores-qdrant==0.9.1
+
+# Multi-Agent Framework (for Teammate 2)
+pyautogen==0.2.16
+
+# Document Processing
+pypdf==6.6.2
+pdfplumber==0.10.4
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.4
+
+# Utilities
+requests==2.31.0
+tqdm==4.66.1
+tenacity==8.5.0
+
+# Optional: OpenAI (if teammates want to use GPT)
+# openai==1.109.1
+# llama-index-llms-openai==0.4.7
+
+# Optional: Anthropic Claude
+# anthropic==0.18.1
+
+# Optional: AgentOps Monitoring
+# agentops==0.2.1

@@ -1,0 +1,121 @@
+# ============================================================
+# ComplyFlow AI - Git Ignore File
+# ============================================================
+
+# Environment Variables (CRITICAL - Never commit API keys!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Qdrant Database (vector data)
+vector_store/qdrant_db/
+*.qdrant
+
+# HuggingFace Cache
+.cache/
+~/.cache/huggingface/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Test Files
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Large Files (optional - if you add large datasets)
+*.csv
+*.xlsx
+*.parquet
+data/raw/
+data/processed/
+
+# Model Files (if you download models locally)
+models/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# IDE
+.spyderproject
+.spyproject
+.ropeproject
+
+# Documentation Build
+docs/_build/
+site/
+
+# Distribution / Packaging
+*.whl
